@@ -1,4 +1,4 @@
-# yazi-go-root.yazi
+# go-root.yazi
 
 A lightweight [Yazi](https://github.com/sxyazi/yazi) plugin that quickly navigates to the root of the current drive.
 
